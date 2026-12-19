@@ -12,12 +12,24 @@
  <g id="group"><use href="#hill" x="20" y="9"/><use href="#hill" x="40" y="18"/><use href="#hill" x="60" y="27"/><use href="#hill" x="80" y="36"/></g>
  <use href="#group" x="80" y="36"/><use href="#group" x="160" y="72"/><use href="#group" x="240" y="108"/><use href="#group" x="320" y="144"/>
  </g>
- <g transform="translate(54 32)">
- <path d="M46 0h87l9 47H37zM37 156h105l-9 48H46z" fill="#007568"/>
- <rect x="14" y="29" width="151" height="146" rx="46" fill="#133138"/>
- <rect x="164" y="81" width="9" height="36" rx="4" fill="#133138"/>
- <path d="M36 106h25l14-37 25 66 14-29h24" stroke="#f7f5ec" stroke-width="9" stroke-linejoin="round" fill="none"/>
- <circle cx="138" cy="106" r="10" fill="#fe6945"/>
+ <g transform="translate(143 134)">
+  <!-- Sport band, angular lugs and five physical controls -->
+  <rect x="-41" y="-111" width="82" height="222" rx="6" fill="#007568"/>
+  <path d="M-30-103h60M-30 103h60" stroke="#00574f" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#133138">
+   <path d="M-63-52l15-40h96l15 40v104L48 92h-96l-15-40z"/>
+   <rect x="-94" y="-11" width="14" height="22" rx="4"/>
+   <rect x="-94" y="-11" width="14" height="22" rx="4" transform="rotate(32)"/>
+   <rect x="-94" y="-11" width="14" height="22" rx="4" transform="rotate(-32)"/>
+   <rect x="80" y="-11" width="14" height="22" rx="4" transform="rotate(32)"/>
+   <rect x="80" y="-13" width="16" height="26" rx="4" transform="rotate(-32)" fill="#ed5937"/>
+   <circle r="85"/>
+  </g>
+  <circle r="75" fill="none" stroke="#547274" stroke-width="11"/>
+  <circle r="75" fill="none" stroke="#d2e5d9" stroke-width="6" stroke-dasharray="3 36.27" transform="rotate(-1.15)"/>
+  <circle r="65" fill="#102b31" stroke="#007568" stroke-width="2"/>
+  <path d="M-49 4h22l14-35 24 62L24 4h21" stroke="#f7f5ec" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  <circle cx="45" cy="4" r="9" fill="#fe6945"/>
  </g>
  <g font-family="Helvetica,Arial,sans-serif" fill="#133138">
  <text x="268" y="147" font-size="110" font-weight="bold" letter-spacing="-6">Wrist<tspan fill="#007568">Wire</tspan></text>
