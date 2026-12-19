@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.fit
+*.FIT
+*.zip
+*.gpx
+*.tcx
+*.env*
+*.key
+connect-personal-api-key
+.venv/

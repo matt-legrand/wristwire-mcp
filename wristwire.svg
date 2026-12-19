@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-labelledby="title">
+<title id="title">WristWire — Your watch. Your data. Your AI.</title>
+<defs>
+ <pattern id="paper" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#d3ded7" fill="none"/></pattern>
+ <clipPath id="crop"><rect width="1200" height="268" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+ <path fill="#f7f5ec" d="M0 0h1200v268H0z"/>
+ <path fill="url(#paper)" d="M0 0h1200v268H0z"/>
+ <g fill="none" stroke="#8fb7a7" stroke-width="2" opacity=".56">
+ <path id="hill" d="M682 300C600 174 888 227 810 77S1150 -88 1288 0"/>
+ <g id="group"><use href="#hill" x="20" y="9"/><use href="#hill" x="40" y="18"/><use href="#hill" x="60" y="27"/><use href="#hill" x="80" y="36"/></g>
+ <use href="#group" x="80" y="36"/><use href="#group" x="160" y="72"/><use href="#group" x="240" y="108"/><use href="#group" x="320" y="144"/>
+ </g>
+ <g transform="translate(54 32)">
+ <path d="M46 0h87l9 47H37zM37 156h105l-9 48H46z" fill="#007568"/>
+ <rect x="14" y="29" width="151" height="146" rx="46" fill="#133138"/>
+ <rect x="164" y="81" width="9" height="36" rx="4" fill="#133138"/>
+ <path d="M36 106h25l14-37 25 66 14-29h24" stroke="#f7f5ec" stroke-width="9" stroke-linejoin="round" fill="none"/>
+ <circle cx="138" cy="106" r="10" fill="#fe6945"/>
+ </g>
+ <g font-family="Helvetica,Arial,sans-serif" fill="#133138">
+ <text x="268" y="147" font-size="110" font-weight="bold" letter-spacing="-6">Wrist<tspan fill="#007568">Wire</tspan></text>
+ <text x="275" y="202" font-size="32" font-weight="500">Your watch. Your data. Your AI.</text>
+ </g>
+ <path d="M896 174l52-54 30 24 65-77 76 62" fill="none" stroke="#007568" stroke-width="7" stroke-linejoin="round"/>
+ <g fill="#ed5937" stroke="#f7f5ec" stroke-width="5"><circle cx="896" cy="174" r="11"/><circle cx="1119" cy="129" r="11"/></g>
+</g>
+</svg>
